@@ -14,12 +14,6 @@ import softball from "@/assets/event-softball.jpg";
 import awards from "@/assets/event-awards.jpg";
 
 export const Route = createFileRoute("/schedule")({
-  head: () => ({
-    meta: [
-      { title: "Schedule — Urban Edge Network" },
-      { name: "description", content: "Live, upcoming and on-demand UEN collegiate sports events." },
-    ],
-  }),
   component: SchedulePage,
 });
 

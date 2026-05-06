@@ -6,12 +6,6 @@ import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { Trophy, Users, Globe, Tv, ExternalLink } from "lucide-react";
 
 export const Route = createFileRoute("/partners")({
-  head: () => ({
-    meta: [
-      { title: "Partners — Urban Edge Network" },
-      { name: "description", content: "UEN's strategic partners: elite collegiate conferences, institutions, and media brands." },
-    ],
-  }),
   component: PartnersPage,
 });
 

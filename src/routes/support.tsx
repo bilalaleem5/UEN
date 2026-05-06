@@ -10,12 +10,6 @@ import { useScrollReveal } from "@/hooks/useScrollReveal";
 import logo from "@/assets/uen-logo.png";
 
 export const Route = createFileRoute("/support")({
-  head: () => ({
-    meta: [
-      { title: "Support — Urban Edge Network" },
-      { name: "description", content: "How can we help? Browse the UEN knowledge base, submit a ticket, or contact our team." },
-    ],
-  }),
   component: SupportPage,
 });
 

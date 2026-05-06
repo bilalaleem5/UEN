@@ -7,12 +7,6 @@ import hardy from "@/assets/hardy-pelt.jpg";
 import todd from "@/assets/todd-brown.jpg";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: "About — Urban Edge Network" },
-      { name: "description", content: "Urban Edge Network reimagines how underrepresented voices are seen, heard, and monetized in the digital media space." },
-    ],
-  }),
   component: AboutPage,
 });
 
